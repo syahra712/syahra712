@@ -23,7 +23,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 ## 🔧 Merged upstream
 
 <!-- latest starts -->
-**Latest merge:** [Signal_filter(): warn instead of raising TypeError when only lowcut exceeds Nyquist](https://github.com/neuropsychology/NeuroKit/pull/1279) in **neuropsychology/NeuroKit** · 2026-11-29
+**Latest merge:** [Enable_fts(): accept a one-shot iterator for columns](https://github.com/simonw/sqlite-utils/pull/903) in **simonw/sqlite-utils** · 2026-11-29
 <!-- latest ends -->
 
 <!-- merged starts -->
@@ -40,6 +40,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 | [**Pyomo/pyomo**](https://github.com/Pyomo/pyomo) | `2.6k` | linear programming | [Fix UnboundLocalError in quadratic walker for InvalidNumber * zero-constant products](https://github.com/Pyomo/pyomo/pull/4063) |
 | [**scikit-learn-contrib/category_encoders**](https://github.com/scikit-learn-contrib/category_encoders) | `2.5k` |  | [Keep JamesStein binary-model mu local instead of module-global](https://github.com/scikit-learn-contrib/category_encoders/pull/547) |
 | [**neuropsychology/NeuroKit**](https://github.com/neuropsychology/NeuroKit) | `2.4k` | biosignals | [Hrv_rsa(): compute RSA_PorgesBohrer on heart period, not heart rate](https://github.com/neuropsychology/NeuroKit/pull/1231)<br/>[Signal_formatpeaks(): drop every nan index together with its value](https://github.com/neuropsychology/NeuroKit/pull/1237)<br/>[Signal_flatline(): count a constant signal as flat](https://github.com/neuropsychology/NeuroKit/pull/1251)<br/>[Mad(): center each slice on its own median when an axis is given](https://github.com/neuropsychology/NeuroKit/pull/1263)<br/>[Eog_intervalrelated(): raise for a DataFrame without EOG_Rate](https://github.com/neuropsychology/NeuroKit/pull/1254)<br/>[Emg_intervalrelated(): check that the amplitude columns exist](https://github.com/neuropsychology/NeuroKit/pull/1253)<br/>[Signal_filter(): warn instead of raising TypeError when only lowcut exceeds Nyquist](https://github.com/neuropsychology/NeuroKit/pull/1279) |
+| [**simonw/sqlite-utils**](https://github.com/simonw/sqlite-utils) | `2.3k` | cli | [Enable_fts(): accept a one-shot iterator for columns](https://github.com/simonw/sqlite-utils/pull/903) |
 | [**ceph/ceph-ansible**](https://github.com/ceph/ceph-ansible) | `1.8k` | ansible | [Ceph_pool: fix arguments passed to list_pools()](https://github.com/ceph/ceph-ansible/pull/7744) |
 | [**pybamm-team/PyBaMM**](https://github.com/pybamm-team/PyBaMM) | `1.7k` | batteries | [Fix kinetics `__all__` listing inverse kinetics submodules](https://github.com/pybamm-team/PyBaMM/pull/5970)<br/>[Keep FuzzyDict.search labels aligned when the term list has blank entries](https://github.com/pybamm-team/PyBaMM/pull/6019) |
 | [**fossasia/voxbento**](https://github.com/fossasia/voxbento) | `1.5k` | web API · access control | [Scope admin transcript routes to the requested event](https://github.com/fossasia/voxbento/pull/813) |
@@ -90,7 +91,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 
 <!-- review starts -->
 <details>
-<summary><b>🕐 In review: 101 PRs across 69 projects</b>, including markitdown, mem0, litellm, crewAI, agno, dspy, ardupilot…</summary>
+<summary><b>🕐 In review: 100 PRs across 68 projects</b>, including markitdown, mem0, litellm, crewAI, agno, dspy, ardupilot…</summary>
 
 <br/>
 
