@@ -51,7 +51,7 @@
     <text x="140" y="252" text-anchor="middle" class="lbl">PRs MERGED UPSTREAM</text>
 
     <rect x="250" y="190" width="192" height="80" rx="12" fill="url(#tile)" stroke="#d0d7de"/>
-    <text x="346" y="230" text-anchor="middle" class="num accn">212k+</text>
+    <text x="346" y="230" text-anchor="middle" class="num accn">213k+</text>
     <text x="346" y="252" text-anchor="middle" class="lbl">★ ON REPOS PATCHED</text>
 
     <rect x="456" y="190" width="192" height="80" rx="12" fill="url(#tile)" stroke="#d0d7de"/>
