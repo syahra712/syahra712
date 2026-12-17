@@ -23,7 +23,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 ## 🔧 Merged upstream
 
 <!-- latest starts -->
-**Latest merge:** [Accept NumPy scalars as bayes_factor reference values](https://github.com/arviz-devs/arviz-stats/pull/557) in **arviz-devs/arviz-stats** · 2026-12-15
+**Latest merge:** [Keep existing references in list attributes in ga4gh_enref](https://github.com/ga4gh/vrs-python/pull/699) in **ga4gh/vrs-python** · 2026-12-16
 <!-- latest ends -->
 
 <!-- merged starts -->
@@ -75,10 +75,10 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 | [**scikit-hep/particle**](https://github.com/scikit-hep/particle) | `168` | analysis | [R-parity of squarks and sleptons](https://github.com/scikit-hep/particle/pull/811)<br/>[Format negative values in str_with_unc](https://github.com/scikit-hep/particle/pull/827) |
 | [**QubesOS/qubes-core-admin**](https://github.com/QubesOS/qubes-core-admin) | `152` |  | [Utils: fix error message for duplicate entry points](https://github.com/QubesOS/qubes-core-admin/pull/916) |
 | [**scikit-hep/hist**](https://github.com/scikit-hep/hist) | `141` | histogram | [Raise for missing exact names in wildcard category lists](https://github.com/scikit-hep/hist/pull/738)<br/>[Accept NumPy integer arrays in from_columns](https://github.com/scikit-hep/hist/pull/748)<br/>[Support dividing a Stack by a scalar or array](https://github.com/scikit-hep/hist/pull/761)<br/>[Accept plain lists and scalars in fill_flattened](https://github.com/scikit-hep/hist/pull/759) |
-| [**openfoodfacts/open-prices**](https://github.com/openfoodfacts/open-prices) | `117` | crowdsourcing | [API: accept `location_id` when updating a proof](https://github.com/openfoodfacts/open-prices/pull/1476) |
+| [**openfoodfacts/open-prices**](https://github.com/openfoodfacts/open-prices) | `118` | crowdsourcing | [API: accept `location_id` when updating a proof](https://github.com/openfoodfacts/open-prices/pull/1476) |
 | [**theochem/grid**](https://github.com/theochem/grid) | `104` | clenshaw curtis | [Return an empty LocalGrid when no point is within the radius](https://github.com/theochem/grid/pull/344)<br/>[Accept NumPy integers when indexing Grid, OneDGrid and PeriodicGrid](https://github.com/theochem/grid/pull/346) |
 | [**pypa/distlib**](https://github.com/pypa/distlib) | `69` | Python packaging | [Use the Python-2.0.1 SPDX license identifier](https://github.com/pypa/distlib/pull/276)<br/>[Keep multi-digit Python versions in split_filename()](https://github.com/pypa/distlib/pull/293) |
-| [**ga4gh/vrs-python**](https://github.com/ga4gh/vrs-python) | `68` | bioinformatics | [Reject trailing input in beacon, gnomAD and SPDI translators](https://github.com/ga4gh/vrs-python/pull/670)<br/>[Handle indefinite Range bound of 0 in normalize](https://github.com/ga4gh/vrs-python/pull/688) |
+| [**ga4gh/vrs-python**](https://github.com/ga4gh/vrs-python) | `68` | bioinformatics | [Reject trailing input in beacon, gnomAD and SPDI translators](https://github.com/ga4gh/vrs-python/pull/670)<br/>[Handle indefinite Range bound of 0 in normalize](https://github.com/ga4gh/vrs-python/pull/688)<br/>[Keep existing references in list attributes in ga4gh_enref](https://github.com/ga4gh/vrs-python/pull/699) |
 | [**sugarlabs/www-v2**](https://github.com/sugarlabs/www-v2) | `65` | hacktoberfest | [Redirect /music-blocks to /musicblocks](https://github.com/sugarlabs/www-v2/pull/1082) |
 | [**scipy/xsf**](https://github.com/scipy/xsf) | `46` |  | [Smirnovp: avoid int overflow in derivative coefficient for large n](https://github.com/scipy/xsf/pull/320) |
 | [**pyccel/sympde**](https://github.com/pyccel/sympde) | `25` | finite elements | [Keep the physical dimension of mappings in Domain.export / Domain.from_file](https://github.com/pyccel/sympde/pull/201)<br/>[Treat the 2D curl of a scalar function as the vector curl](https://github.com/pyccel/sympde/pull/206)<br/>[Raise a clear error for dot/cross of scalar-valued functions](https://github.com/pyccel/sympde/pull/210) |
@@ -94,7 +94,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 
 <!-- review starts -->
 <details>
-<summary><b>🕐 In review: 90 PRs across 64 projects</b>, including markitdown, mem0, litellm, crewAI, agno, dspy, ardupilot…</summary>
+<summary><b>🕐 In review: 89 PRs across 64 projects</b>, including markitdown, mem0, litellm, crewAI, agno, dspy, ardupilot…</summary>
 
 <br/>
 
