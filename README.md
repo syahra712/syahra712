@@ -107,7 +107,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 | [agno-agi/agno](https://github.com/agno-agi/agno/pull/9596) | `44k` | Chain exception causes in tool, model, and vectordb error paths |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy/pull/10227) | `40k` | Add sort_keys=True to tool call/result JSON serialization |
 | [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot/pull/34806) | `17k` | Tools: param_unpack.py: support param.pck files with defaults |
-| [arrow-py/arrow](https://github.com/arrow-py/arrow/pull/1391) | `9k` | Use calendar months for humanize month and quarter granularity |
+| [arrow-py/arrow](https://github.com/arrow-py/arrow/pull/1391) | `9.1k` | Use calendar months for humanize month and quarter granularity |
 | [marshmallow-code/marshmallow](https://github.com/marshmallow-code/marshmallow/pull/3073) | `7.2k` | Reject leading/trailing hyphen in the last domain label in validate.Email |
 | [containers/podman-compose](https://github.com/containers/podman-compose/pull/1581) | `6.3k` | Support passing --scale multiple times |
 | [skorch-dev/skorch](https://github.com/skorch-dev/skorch/pull/1175) | `6.2k` | Restore best score in PassthroughScoring when continuing training |
