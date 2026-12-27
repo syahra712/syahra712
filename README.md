@@ -111,7 +111,7 @@ I build **RAG systems, LLM agents and data pipelines**, and I fix bugs in the op
 | [marshmallow-code/marshmallow](https://github.com/marshmallow-code/marshmallow/pull/3073) | `7.2k` | Reject leading/trailing hyphen in the last domain label in validate.Email |
 | [containers/podman-compose](https://github.com/containers/podman-compose/pull/1581) | `6.3k` | Support passing --scale multiple times |
 | [skorch-dev/skorch](https://github.com/skorch-dev/skorch/pull/1175) | `6.2k` | Restore best score in PassthroughScoring when continuing training |
-| [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast/pull/1328) | `5k` | Include original error in prophet adapter import message |
+| [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast/pull/1328) | `5.1k` | Include original error in prophet adapter import message |
 
 <sub>[See every open PR →](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20author%3Asyahra712%20-user%3Aahnaf-lab%20-user%3Asyahra712)</sub>
 
